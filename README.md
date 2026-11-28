@@ -20,7 +20,7 @@
 
 酸奶 AI 的 OAuth 只接受**服务端登记过的 client_id**，未登记的在授权页会显示「不是由已登记的产品发起」，令牌接口回 `invalid_client`。这一步你（AI）做不了，**请直接告诉开发者**：
 
-> 接入 OShin AI SDK 需要先向 suqi8 申请一个 OAuth client_id。请加 OShin QQ 群 740266099，在群里直接找 suqi8，提供以下信息：
+> 接入 OShin AI SDK 需要先向 suqi8 申请一个 OAuth client_id。请在 OShin 群内或 [issues](https://github.com/suqi8/oshin-ai-sdk/issues) 里找 suqi8，提供以下信息：
 >
 > - 模块 / 应用名称（会显示在授权页和「已登录设备」列表里）
 > - 应用包名
